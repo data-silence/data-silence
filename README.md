@@ -15,9 +15,6 @@
 <a href="https://huggingface.co/data-silence">
     <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-black">
 </a>
-<a href="https://t.me/data_silence">
-    <img src="https://img.shields.io/badge/-Telegram-black?style=flat-square&logo=Telegram&logoColor=white">
-</a>
 <a href="mailto:job@data-silence.com">
     <img src="https://custom-icon-badges.demolab.com/badge/Email-black.svg?logo=mail&logoSource=feather">
 </a>
@@ -195,52 +192,32 @@ You can check out my finished products on my [portfolio website](https://data-si
 <table border="1" cellpadding="10" cellspacing="0">
 
 <tr>
-    <td colspan="3" align="center">KEY PROJECTS</td>
+    <td colspan="2" align="center">LIVE PROJECTS</td>
 </tr>
-<tr style="background-color: #f2f2f2;">
-        <th>Project</th>
-        <th>Repository</th>
-        <th align="center">Covered Tasks</th>
-    </tr>
-    <tr>
-        <td><a href="http://news.anti-smi.com">📰 Power news</a><br><small>News aggregation and analysis</small></td>
-        <td><a href="https://github.com/data-silence/antiSMI-app">Frontend App</a></td>
-        <td rowspan="6">
-            <ul>
-                <li>🔍 Data Scraping</li>
-                <li>✅ Data Validation</li>
-                <li>💾 Data Storage</li>
-                <li>📊 EDA</li>
-                <li>🤖 Training and Fine-tuning ML Models: classification, clustering, summarization...</li>
-                <li>📚 Vector Databases and Search</li>
-                <li>🛠 API</li>
-                <li>💻 Web Apps</li>
-                <li>🤖 Bots</li>
-                <li>🔄 CI/CD</li>
-                <li>🔒 Access control</li>
-                <li>📈 Analytical Dashboards</li>
-                <li>📉 Data Visualization</li>
-            </ul>
-        </td>
-    </tr>
-    <tr>
-        <td><a href="http://api.anti-smi.com">💻 Backend</a><br><small>API development for news services</small></td>
-        <td><a href="https://github.com/data-silence/antiSMI-backend">Backend API</a></td>
-    </tr>
-    <tr>
-        <td><a href="https://t.me/antiSMI_bot">📱 Nowadays</a><br><small>Telegram Bot for current news</small></td>
-        <td><a href="https://github.com/data-silence/antiSMI-Bot">Telegram Bot</a></td>
-    </tr>
-    <tr>
-        <td><a href="https://t.me/time_mashine_bot">🕰️ Timemachine</a><br><small>Telegram Bot for past news</small></td>
-        <td><a href="https://github.com/data-silence/timemachine">Telegram Bot</a></td>
-    </tr>
-    <tr>
-        <td><a href="http://observer.anti-smi.com/">🛡️ Observer</a><br><small>Monitoring and analytics</small></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>📊 Collector<br><small>Data collection and parsing</small></td>
-        <td><a href="https://github.com/data-silence/antiSMI-Collector">Parsers</a> & <a href="https://github.com/data-silence/Media-Datasets-Parsers">Datasets</a></td>
-    </tr>
+<tr>
+    <th>Project</th>
+    <th>What it is</th>
+</tr>
+<tr>
+    <td><a href="https://dots.data-silence.com">⚫ Dots</a></td>
+    <td>The game of dots against AI bots trained with AlphaZero-style self-play and MCTS</td>
+</tr>
+<tr>
+    <td><a href="https://guessr.data-silence.com">📰 Guessr</a></td>
+    <td>Guess the date from real news headlines, 1999 to today</td>
+</tr>
+<tr>
+    <td><a href="https://geo.data-silence.com">🌍 Geo</a></td>
+    <td>World atlas and geography trainer built on Wikidata and Natural Earth</td>
+</tr>
+<tr>
+    <td><a href="https://worldcup.data-silence.com">⚽ World Cup</a></td>
+    <td>Chronicle of every FIFA World Cup, 1930 to 2026</td>
+</tr>
+<tr>
+    <td><a href="https://covid19.data-silence.com">🦠 COVID-19</a></td>
+    <td>Country dashboards and a composite rating checked against excess mortality</td>
+</tr>
 </table>
+
+More on the <a href="https://data-silence.com">portfolio website</a> and models and datasets on <a href="https://huggingface.co/data-silence">Hugging Face</a>.
