@@ -9,9 +9,6 @@
 <a href="https://data-silence.com">
     <img src="https://custom-icon-badges.demolab.com/badge/Portfolio-black?style=flat-square&logo=home&logoSource=feather">
 </a>
-<a href="https://www.overleaf.com/read/zddtmmwfnhtg#48c36e">
-    <img src="https://custom-icon-badges.demolab.com/badge/CV-black?style=flat-square&logo=user&logoSource=feather">
-</a>  
 <a href="https://huggingface.co/data-silence">
     <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-black">
 </a>
